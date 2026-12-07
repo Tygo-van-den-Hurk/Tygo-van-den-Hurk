@@ -90,9 +90,9 @@ location: Eindhoven, the Netherlands
   <p>My latest actions on GitHub:</p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2](https://github.com/simplecog/imcc/issues/2) in [simplecog/imcc](https://github.com/simplecog/imcc)
-2. 🎉 Merged PR [#437099](https://github.com/NixOS/nixpkgs/pull/437099) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-3. 🗣 Commented on [#1843](https://github.com/NotAShelf/nvf/pull/1843#issuecomment-6153560671) in [NotAShelf/nvf](https://github.com/NotAShelf/nvf)
+1. 🚀 Published release [v0.1.0](https://github.com/Tygo-van-den-Hurk/Roll.rs/releases/tag/v0.1.0) in [Tygo-van-den-Hurk/Roll.rs](https://github.com/Tygo-van-den-Hurk/Roll.rs)
+2. ❗ Opened issue [#2](https://github.com/simplecog/imcc/issues/2) in [simplecog/imcc](https://github.com/simplecog/imcc)
+3. 🎉 Merged PR [#437099](https://github.com/NixOS/nixpkgs/pull/437099) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 4. 🎉 Merged PR [#1843](https://github.com/NotAShelf/nvf/pull/1843) in [NotAShelf/nvf](https://github.com/NotAShelf/nvf)
 5. 🗣 Commented on [#1843](https://github.com/NotAShelf/nvf/pull/1843#issuecomment-6151210185) in [NotAShelf/nvf](https://github.com/NotAShelf/nvf)
 <!--END_SECTION:activity-->
