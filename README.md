@@ -58,29 +58,29 @@ location: Eindhoven, the Netherlands
     <tr>
       <td style="width: 33.33%; padding: 4px;">
         <div align="center">
-          <img
+          <a href="http://github.com/school-Tygo-van-den-Hurk"><img
             src="http://github.com/school-Tygo-van-den-Hurk.png"
             alt="The avatar of my school GitHub organization."
-            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
-          <p><strong>School</strong></p>
+            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;"></a>
+          <p><a href="http://github.com/school-Tygo-van-den-Hurk"><strong>School</strong></a></p>
         </div>
       </td>
       <td style="width: 33.33%; padding: 4px;">
         <div align="center">
-          <img
-            src="http://github.com/homelab-Tygo-van-den-Hurk.png"
-            alt="The avatar of my homelab GitHub organization."
-            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
-          <p><strong>HomeLab</strong></p>
+          <a href="http://github.com/HomeLab-Tygo-van-den-Hurk"><img
+            src="http://github.com/HomeLab-Tygo-van-den-Hurk.png"
+            alt="The avatar of my HomeLab GitHub organization."
+            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;"></a>
+          <p><a href="http://github.com/HomeLab-Tygo-van-den-Hurk"><strong>HomeLab</strong></a></p>
         </div>
       </td>
       <td style="width: 33.33%; padding: 4px;">
         <div align="center">
-          <img
-            src="http://github.com/legacy-Tygo-van-den-Hurk.png"
-            alt="The avatar of my legacy GitHub organization."
-            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;">
-          <p><strong>Legacy</strong></p>
+          <a href="http://github.com/Legacy-Tygo-van-den-Hurk"><img
+            src="http://github.com/Legacy-Tygo-van-den-Hurk.png"
+            alt="The avatar of my Legacy GitHub organization."
+            style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;"></a>
+          <p><a href="http://github.com/Legacy-Tygo-van-den-Hurk"><strong>Legacy</strong></a></p>
         </div>
       </td>
     </tr>
