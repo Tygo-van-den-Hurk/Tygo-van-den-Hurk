@@ -90,11 +90,11 @@ location: Eindhoven, the Netherlands
   <p>My latest actions on GitHub:</p>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#95](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/pull/95) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
-2. 🗣 Commented on [#95](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/pull/95#issuecomment-7730814685) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
-3. 🚀 Published release [v0.1.0](https://github.com/Tygo-van-den-Hurk/Roll.rs/releases/tag/v0.1.0) in [Tygo-van-den-Hurk/Roll.rs](https://github.com/Tygo-van-den-Hurk/Roll.rs)
-4. ❗ Opened issue [#2](https://github.com/simplecog/imcc/issues/2) in [simplecog/imcc](https://github.com/simplecog/imcc)
-5. 🗣 Commented on [#1843](https://github.com/NotAShelf/nvf/pull/1843#issuecomment-6151210185) in [NotAShelf/nvf](https://github.com/NotAShelf/nvf)
+1. 🚀 Published release [v0.3.1](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/releases/tag/v0.3.1) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
+2. 🚀 Published release [v0.3.0](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/releases/tag/v0.3.0) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
+3. 🚀 Published release [v0.1.0](https://github.com/Tygo-van-den-Hurk/Delta-e/releases/tag/v0.1.0) in [Tygo-van-den-Hurk/Delta-e](https://github.com/Tygo-van-den-Hurk/Delta-e)
+4. ℹ️ Assigned PR [#95](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/pull/95) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
+5. 🗣 Commented on [#95](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev/pull/95#issuecomment-7730814685) in [homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev](https://github.com/homelab-Tygo-van-den-Hurk/Tygo.van.den.Hurk.dev)
 <!--END_SECTION:activity-->
 
 </section>
