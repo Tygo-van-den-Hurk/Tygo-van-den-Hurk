@@ -90,11 +90,11 @@ location: Eindhoven, the Netherlands
   <p>My latest actions on GitHub:</p>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.2.0](https://github.com/Tygo-van-den-Hurk/Delta-e/releases/tag/v0.2.0) in [Tygo-van-den-Hurk/Delta-e](https://github.com/Tygo-van-den-Hurk/Delta-e)
-2. 🎉 Merged PR [#19](https://github.com/Tygo-van-den-Hurk/NixOS/pull/19) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
-3. ℹ️ Labeled PR [#19](https://github.com/Tygo-van-den-Hurk/NixOS/pull/19) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
-4. ℹ️ Labeled PR [#19](https://github.com/Tygo-van-den-Hurk/NixOS/pull/19) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
-5. ℹ️ Labeled PR [#19](https://github.com/Tygo-van-den-Hurk/NixOS/pull/19) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
+1. 🚀 Published release [v0.33.0](https://github.com/Tygo-van-den-Hurk/NixOS/releases/tag/v0.33.0) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
+2. 🚀 Published release [v0.32.2](https://github.com/Tygo-van-den-Hurk/NixOS/releases/tag/v0.32.2) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
+3. 🚀 Published release [v0.32.1](https://github.com/Tygo-van-den-Hurk/NixOS/releases/tag/v0.32.1) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
+4. 🚀 Published release [v0.2.0](https://github.com/Tygo-van-den-Hurk/Delta-e/releases/tag/v0.2.0) in [Tygo-van-den-Hurk/Delta-e](https://github.com/Tygo-van-den-Hurk/Delta-e)
+5. 🎉 Merged PR [#19](https://github.com/Tygo-van-den-Hurk/NixOS/pull/19) in [Tygo-van-den-Hurk/NixOS](https://github.com/Tygo-van-den-Hurk/NixOS)
 <!--END_SECTION:activity-->
 
 </section>
